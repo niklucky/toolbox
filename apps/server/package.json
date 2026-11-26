@@ -1,0 +1,10 @@
+{
+  "name": "@toolbox/server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@toolbox/contracts": "workspace:*",
+    "@toolbox/telegram": "workspace:*",
+    "@toolbox/web": "workspace:*"
+  }
+}
